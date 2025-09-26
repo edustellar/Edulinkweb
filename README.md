@@ -8,6 +8,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
     <style>
+        /* Pengaturan untuk mencegah scroll horizontal */
+        html, body {
+            width: 100%;
+            overflow-x: hidden;
+        }
         html { scroll-behavior: smooth; }
         body { font-family: 'Inter', sans-serif; background-color: #f1f5f9; }
         .dark body { background-color: #0f172a; }
@@ -943,4 +948,6 @@
     </script>
 </body>
 </html>
+
+
 
